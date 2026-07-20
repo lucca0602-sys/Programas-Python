@@ -1,0 +1,71 @@
+#Declaração de métodos
+
+''' Para realizar as operações nos metodos utilizei uma simples controle de variaveis 
+apenas recebendo duas entradas e as associando a duas variaveis, depois realizando as operações com as mesmas.
+'''
+def soma():
+   result=n1+n2
+   print('A soma desses dois números é igual a: ')
+   print(result)
+
+def subtrai():
+    result=n1-n2
+    print('A subtrção desses dois números é igual a: ')
+    print(result)
+
+def divide():
+#Neste metodo realizo uma verificação nos numeros escolhidos para que não haja tentativas de divisão por zero
+    if n2==0:
+       print('Não é possivel realizar uma divisão por zero')
+       return
+    
+    result=n1/n2
+    print('A Divisão desses dois numeros é igual a: ')
+    print(result)
+
+def multiplica():
+    result=n1*n2
+    print('A Multiplicação desses dois numeros é igual a: ')
+    print(result)
+
+
+''' o menu esta dentro de um while true para que ele se repita sempre que o usuario desejar'''
+while True:
+    
+    print('---------> Calculadora Simples! <---------')
+    
+#ENTRADAS(NUMEROS)
+    n1=int(input('Digite o primeiro número da operação:  '))
+
+    n2=int(input('Digite o segundo número da operação:  '))
+    
+#ESCOLHA DE OPERAÇOES(MENU)
+    print(" Escolha a Operação desejada!:   ")
+
+    print(" 1- Soma")
+    print(" 2- Subtração")
+    print(" 3- Divisão")
+    print(" 4- Multiplicação")
+    print(" 5- Fechar")
+    
+
+#TOMADA DE DECISÃO
+    escolha=int(input("Digite o numero da operação que você deseja realizar: "))
+
+   
+    if escolha==1:
+        soma()
+
+    elif escolha==2:
+        subtrai()
+
+    elif escolha==3:
+        divide()
+    
+    elif escolha==4:
+        multiplica()
+
+    elif escolha==5:
+        break
+    else:
+        print('Opção invalida!')
