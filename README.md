@@ -23,13 +23,7 @@ O programa funciona pelo terminal e permite organizar tarefas de estudo por meio
 - `enumerate()`
 - Manipulação de listas
 
-## Como executar
 
-Execute o arquivo principal com:
-
-```bash
-python app.py
-```
 
 ## Objetivo
 
